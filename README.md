@@ -1,5 +1,5 @@
-# Obstacle_detector
-ROS2 path and trajectory planner repository(Team Elite).
+# Obstacle_detection
+ROS2 Obstacle_detection repository(Team Elite).
 
 ## Main Contributor
 Nirsitha ([@nir2097s](https://git.hs-coburg.de/nir2097s))
@@ -29,7 +29,7 @@ The ObstacleDetection component monitors real-time LiDAR scan data (/scan) to de
 ### Node: `ObstacleDetection`
 #### Topics
 
-### 🧾 TrajectoryPlanner – Topic Interface Table
+### 🧾 Obstacle_detection – Topic Interface Table
 
 | **Topic**                   | **Input/Output** | **Message Type**               | *Description**                                                  |
 |----------------------------|---------|---------------------------------|------------------------------------------------------------------|
@@ -51,7 +51,7 @@ The ObstacleDetection component monitors real-time LiDAR scan data (/scan) to de
    
 ## Functionality
 
-The ObstacleDetector is a ROS 2 node designed to detect nearby obstacles using LaserScan data. It identifies obstacles in a specific angular and distance range and publishes detection status to inform other system components (e.g., Master controler or TrajectoryPlanner).
+The ObstacleDetection is a ROS 2 node designed to detect nearby obstacles using LaserScan data. It identifies obstacles in a specific angular and distance range and publishes detection status to inform other system components (e.g., Master controler or TrajectoryPlanner).
 
 
 ---
