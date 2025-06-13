@@ -1,0 +1,36 @@
+running egg_info
+creating ../build/obstacle_detector/obstacle_detector.egg-info
+writing ../build/obstacle_detector/obstacle_detector.egg-info/PKG-INFO
+writing dependency_links to ../build/obstacle_detector/obstacle_detector.egg-info/dependency_links.txt
+writing entry points to ../build/obstacle_detector/obstacle_detector.egg-info/entry_points.txt
+writing requirements to ../build/obstacle_detector/obstacle_detector.egg-info/requires.txt
+writing top-level names to ../build/obstacle_detector/obstacle_detector.egg-info/top_level.txt
+writing manifest file '../build/obstacle_detector/obstacle_detector.egg-info/SOURCES.txt'
+reading manifest file '../build/obstacle_detector/obstacle_detector.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file '../build/obstacle_detector/obstacle_detector.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/hs-coburg.de/nir2097s/nir_ws/src/obstacle_detection/build/obstacle_detector/build
+creating /home/hs-coburg.de/nir2097s/nir_ws/src/obstacle_detection/build/obstacle_detector/build/lib
+creating /home/hs-coburg.de/nir2097s/nir_ws/src/obstacle_detection/build/obstacle_detector/build/lib/obstacle_detector
+copying obstacle_detector/__init__.py -> /home/hs-coburg.de/nir2097s/nir_ws/src/obstacle_detection/build/obstacle_detector/build/lib/obstacle_detector
+copying obstacle_detector/obstacle_detector.py -> /home/hs-coburg.de/nir2097s/nir_ws/src/obstacle_detection/build/obstacle_detector/build/lib/obstacle_detector
+running install
+running install_lib
+creating /home/hs-coburg.de/nir2097s/nir_ws/src/obstacle_detection/install/obstacle_detector/lib/python3.10/site-packages/obstacle_detector
+copying /home/hs-coburg.de/nir2097s/nir_ws/src/obstacle_detection/build/obstacle_detector/build/lib/obstacle_detector/__init__.py -> /home/hs-coburg.de/nir2097s/nir_ws/src/obstacle_detection/install/obstacle_detector/lib/python3.10/site-packages/obstacle_detector
+copying /home/hs-coburg.de/nir2097s/nir_ws/src/obstacle_detection/build/obstacle_detector/build/lib/obstacle_detector/obstacle_detector.py -> /home/hs-coburg.de/nir2097s/nir_ws/src/obstacle_detection/install/obstacle_detector/lib/python3.10/site-packages/obstacle_detector
+byte-compiling /home/hs-coburg.de/nir2097s/nir_ws/src/obstacle_detection/install/obstacle_detector/lib/python3.10/site-packages/obstacle_detector/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/hs-coburg.de/nir2097s/nir_ws/src/obstacle_detection/install/obstacle_detector/lib/python3.10/site-packages/obstacle_detector/obstacle_detector.py to obstacle_detector.cpython-310.pyc
+running install_data
+creating /home/hs-coburg.de/nir2097s/nir_ws/src/obstacle_detection/install/obstacle_detector/share/ament_index
+creating /home/hs-coburg.de/nir2097s/nir_ws/src/obstacle_detection/install/obstacle_detector/share/ament_index/resource_index
+creating /home/hs-coburg.de/nir2097s/nir_ws/src/obstacle_detection/install/obstacle_detector/share/ament_index/resource_index/packages
+copying resource/obstacle_detector -> /home/hs-coburg.de/nir2097s/nir_ws/src/obstacle_detection/install/obstacle_detector/share/ament_index/resource_index/packages
+copying package.xml -> /home/hs-coburg.de/nir2097s/nir_ws/src/obstacle_detection/install/obstacle_detector/share/obstacle_detector
+running install_egg_info
+Copying ../build/obstacle_detector/obstacle_detector.egg-info to /home/hs-coburg.de/nir2097s/nir_ws/src/obstacle_detection/install/obstacle_detector/lib/python3.10/site-packages/obstacle_detector-0.0.0-py3.10.egg-info
+running install_scripts
+Installing obstacle_detector script to /home/hs-coburg.de/nir2097s/nir_ws/src/obstacle_detection/install/obstacle_detector/lib/obstacle_detector
+writing list of installed files to '/home/hs-coburg.de/nir2097s/nir_ws/src/obstacle_detection/build/obstacle_detector/install.log'
