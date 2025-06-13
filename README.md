@@ -2,7 +2,7 @@
 ROS2 path and trajectory planner repository(Team Elite).
 
 ## Main Contributor
-Sachin ([@nir2097s](https://git.hs-coburg.de/nir2097s))
+Nirsitha ([@nir2097s](https://git.hs-coburg.de/nir2097s))
 
 ## Component Description
 
@@ -45,10 +45,6 @@ The ObstacleDetection component monitors real-time LiDAR scan data (/scan) to de
 
 ## User Story
 
-C2.2:
-As a Trajectory Planner component,
-I want to compute a time-based trajectory with velocity, acceleration, and deceleration limits,
-So that the ego-vehicle follows the path smoothly and efficiently.
 
 ## Acceptance Criteria:
 
