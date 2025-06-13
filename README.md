@@ -1,4 +1,4 @@
-# Trajectory Planner
+# Obstacle_detector
 ROS2 path and trajectory planner repository(Team Elite).
 
 ## Main Contributor
@@ -34,7 +34,7 @@ The ObstacleDetection component monitors real-time LiDAR scan data (/scan) to de
 | **Topic**                   | **Input/Output** | **Message Type**               | *Description**                                                  |
 |----------------------------|---------|---------------------------------|------------------------------------------------------------------|
 | `/sacn`                | Input   | `sensor_msgs/msg/LaserScan`     | Subscribes /scan for Raw LiDAR data that is used to detect obstacles in various regions.                 |
-| ``         | Output  | `std_msgs/msg/Bool` | Publishes obstacle data (/obstacle_detected)to Master controler.      |
+| `obstacle_detected`         | Output  | `std_msgs/msg/Bool` | Publishes obstacle data (/obstacle_detected)to Master controler.      |
 
 ## RQT_graph
 ---
