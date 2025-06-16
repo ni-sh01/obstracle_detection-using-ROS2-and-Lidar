@@ -11,7 +11,7 @@ The ObstacleDetection component monitors real-time LiDAR scan data (/scan) to de
 ---
 
 <div align="center">
-    <img src="Images/tp_image.jpg" height=500, width=800>
+    <img src="obstacle_detector/interface.PNG" height=500, width=800>
 </div>
 
 ---
