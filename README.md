@@ -39,7 +39,7 @@ The ObstacleDetection component monitors real-time LiDAR scan data (/scan) to de
 ## RQT_graph
 ---
 <div align="center">
-    <img src="Images/rqt_pic.png" height=500, width=800>
+    <img src="rosgraph.png" height=500, width=800>
 </div>
 ---
 
@@ -102,10 +102,15 @@ The ObstacleDetection is a ROS 2 node designed to detect nearby obstacles using 
 ```bash
  source install/setup.bash
 ```
+4. start new terminal connect to the jetson, run the lidar node
+```bash
+ ros2 run ydlidar ydlidar_node
+```
+
 
 ## Usage
 ### Launching the Nodes
-To launch all of the nodes in lateral control package, run the following command:
+To launch all of the nodes in package, run the following command:
 
 ```bash
 ros2 run Obstacle_detection Obstacle_detector
