@@ -44,10 +44,13 @@ The ObstacleDetection component monitors real-time LiDAR scan data (/scan) to de
 ---
 
 ## User Story
-
+C2.1 As an Obstacle Detection Component, I want to continuously detect and classify obstacles on the road using LiDAR So that the shuttle can avoid collisions and navigate safely.
 
 ## Acceptance Criteria:
-
+AC1: The obstacle detection component subscribes /scan topic from LIDAR sensor
+AC2: The obstacle detection component must filter and declare the objects within the Defined angular range -100 and 30 and radius 0.5m as obstacles
+AC3: The obstacle detection component publish the obstacle_detected=true if obstacle is detected
+AC4: The obstacle detection component publish the obstacle_detected=false, If no obstacle detected.
    
 ## Functionality
 
