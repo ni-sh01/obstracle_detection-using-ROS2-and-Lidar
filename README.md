@@ -123,6 +123,11 @@ The `ObstacleDetection` component dynamically monitors LiDAR scan data and adjus
 - **Dynamic Detection Window**: Expands detection range left or right based on real-time steering angle from `/ackermann_drive`.
 - **Steering-Aware Filtering**: Filters LiDAR data relative to the actual vehicle trajectory, improving detection accuracy.
 - **Smarter Safety**: Minimizes blind spots and boosts hazard recognition during turns or complex paths.
+---
+## Output
+<div align="center">
+    <img src="obstacle_detector/output2.png" height=400, width=1000>
+</div>
 
 
 
