@@ -1,0 +1,10 @@
+************* Module obstacle_detector.obstacle_detector
+obstacle_detector/obstacle_detector.py:20:0: R0902: Too many instance attributes (11/7) (too-many-instance-attributes)
+obstacle_detector/obstacle_detector.py:81:4: R0914: Too many local variables (18/15) (too-many-locals)
+obstacle_detector/obstacle_detector.py:141:4: R0913: Too many arguments (7/5) (too-many-arguments)
+obstacle_detector/obstacle_detector.py:141:4: R0917: Too many positional arguments (7/5) (too-many-positional-arguments)
+obstacle_detector/obstacle_detector.py:141:4: R0915: Too many statements (65/50) (too-many-statements)
+
+------------------------------------------------------------------
+Your code has been rated at 9.64/10 (previous run: 9.43/10, +0.21)
+
